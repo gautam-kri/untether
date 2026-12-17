@@ -5,3 +5,8 @@ Color_scheme.jpeg
 reference_style.jpg
 font.zip
 logo.svg
+
+# Source PNGs for the founder portrait; the site loads the webp
+# conversions beside them (~93% smaller).
+public/founder-harish-new.png
+public/founder-art-harish-new.png
